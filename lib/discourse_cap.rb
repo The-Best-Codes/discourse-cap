@@ -49,9 +49,7 @@ module ::DiscourseCap
   def self.normalize_path(path)
     path = path.to_s.strip
     base_path = Discourse.base_path.to_s
-    if base_path.present? && path.start_with?("#{base_path}/")
-      path = path.delete_prefix(base_path)
-    end
+    path = path.delete_prefix(base_path) if base_path.present? && path.start_with?("#{base_path}/")
     path = path.sub(/\.json\z/, "")
     path = path.chomp("/") if path.length > 1
     path.start_with?("/") ? path : "/#{path}"
