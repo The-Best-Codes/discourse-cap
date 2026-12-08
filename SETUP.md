@@ -18,7 +18,7 @@ hooks:
         cd: $home/plugins
         cmd:
           - git clone https://github.com/discourse/docker_manager.git
-          - git clone https://github.com/YOUR-NAME/discourse-cap.git
+          - git clone https://github.com/The-Best-Codes/discourse-cap.git
 ```
 
 Then rebuild:
