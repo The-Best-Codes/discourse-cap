@@ -1,0 +1,39 @@
+plugins:
+  cap_enabled:
+    default: false
+    client: true
+  cap_endpoint:
+    default: ""
+    client: true
+  cap_secret:
+    default: ""
+    client: false
+    secret: true
+  cap_protect_signup:
+    default: true
+    client: true
+  cap_protect_login:
+    default: true
+    client: true
+  cap_protect_forgot_password:
+    default: true
+    client: false
+  cap_protected_routes:
+    default: ""
+    type: list
+    list_type: simple
+    client: false
+  cap_skip_trust_level:
+    default: 1
+    min: 0
+    max: 5
+    client: false
+  cap_show_widget:
+    default: true
+    client: true
+  cap_widget_script_url:
+    default: "https://cdn.jsdelivr.net/npm/cap-widget@0.1.65"
+    client: true
+  cap_fail_open:
+    default: false
+    client: false

@@ -1,0 +1,15 @@
+en:
+  discourse_cap:
+    verification_failed: "We couldn't confirm you're human. Please try again."
+  site_settings:
+    cap_enabled: "Enable Cap CAPTCHA protection."
+    cap_endpoint: "Your Cap widget endpoint: https://YOUR-CAP-SERVER/YOUR-SITE-KEY/ (copy it from the capd dashboard)."
+    cap_secret: "The site key's secret from the capd dashboard (not your ADMIN_KEY)."
+    cap_protect_signup: "Require Cap to create an account."
+    cap_protect_login: "Require Cap to log in, and to request a login link or login code."
+    cap_protect_forgot_password: "Require Cap to request a password reset email."
+    cap_protected_routes: "Extra actions to protect, one per line. Examples: <code>POST /posts</code> (new topics and replies), <code>POST /invites</code>, <code>PUT /u/*</code>, <code>posts#create</code>. GET requests are never challenged."
+    cap_skip_trust_level: "Logged-in users at or above this trust level skip Cap on the extra actions above. Staff always skip. Set to 5 to challenge every non-staff user."
+    cap_show_widget: "Show the Cap checkbox on the signup and login forms. When off, Cap solves invisibly on submit."
+    cap_widget_script_url: "Where the Cap widget script is loaded from. Use https://YOUR-CAP-SERVER/assets/widget.js to self-host it."
+    cap_fail_open: "If the Cap server is down or unreachable, let requests through instead of blocking them. Invalid tokens are always blocked."

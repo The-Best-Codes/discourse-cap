@@ -1,0 +1,15 @@
+.discourse-cap {
+  margin: 0.75em 0;
+
+  cap-widget {
+    --cap-background: var(--secondary);
+    --cap-border-color: var(--primary-low);
+    --cap-color: var(--primary);
+    --cap-checkbox-background: var(--secondary);
+    --cap-checkbox-border: 1px solid var(--primary-low-mid);
+    --cap-spinner-color: var(--tertiary);
+    --cap-spinner-background-color: var(--primary-low);
+    --cap-font: var(--font-family);
+    --cap-border-radius: var(--d-border-radius-large, 8px);
+  }
+}
